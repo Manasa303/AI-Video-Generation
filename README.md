@@ -1,4 +1,4 @@
-# AI-Video-Generation
+# AI-Video-Generation - Assignment 1 Script given.
 All about AI Video Generation.
 
 
